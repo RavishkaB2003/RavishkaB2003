@@ -61,9 +61,9 @@ I build end-to-end web applications primarily with the **MERN stack**, alongside
 ## GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=RavishkaB2003&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Ravishka's GitHub Stats" height="175" />
-  &nbsp;
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RavishkaB2003&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&langs_count=4&hide=html,css,c%2B%2B,dart,cmake,c%23,php,swift,c" alt="Most Used Languages" height="175" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=RavishkaB2003&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Ravishka's GitHub Stats" height="185" />
+  &nbsp;&nbsp;
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RavishkaB2003&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&langs_count=4&card_width=360&hide=html,css,c%2B%2B,dart,cmake,c%23,php,swift,c" alt="Most Used Languages" height="185" />
 </p>
 
 <p align="center">
