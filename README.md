@@ -50,26 +50,21 @@ I build end-to-end web applications primarily with the **MERN stack**, alongside
 
 | Project | Stack | Summary | Links |
 | :--- | :--- | :--- | :--- |
-| **PayPulse** | React · TypeScript · Node.js · Gemini AI | AI milestone escrow platform with Gemini vision receipt &amp; waybill scanning, 94% Vitest coverage, Playwright E2E tests, and Docker CI/CD. | [Repo](https://github.com/RavishkaB2003/Paypal-AI-Hackathon-) · [Live](https://paypal-ai-hackathon-one.vercel.app) |
-| **Kapruka Concierge** | React · TypeScript · Gemini AI · MCP | Multilingual (EN / SI / Tanglish) conversational gifting store connected to live store tools over MCP. | [Repo](https://github.com/RavishkaB2003/kapruka-mcp-challenge) · [Live](https://kapruka-mcp-challenge.vercel.app) |
-| **Project NOVA** | Python · Vosk · Win32 | 100% offline Windows voice-controlled assistive desktop companion with a `&lt;35 MB` floating HUD. | [Repo](https://github.com/RavishkaB2003/Nova-Desktop-Companion) |
-| **Animeta** | React · Tailwind · Appwrite · GraphQL | Responsive anime discovery app powered by AniList GraphQL with debounced search and live trending tracking. | [Repo](https://github.com/RavishkaB2003/Animeta) · [Live](https://animeta-pi.vercel.app) |
+| **PayPulse** | React · TypeScript · Node.js · Gemini AI | AI milestone escrow platform with Gemini vision receipt &amp; waybill scanning, 94% Vitest coverage, Playwright E2E tests, and Docker CI/CD. | [Repo](https://github.com/RavishkaB2003/Paypal-AI-Hackathon-)&nbsp;·&nbsp;[Live](https://paypal-ai-hackathon-one.vercel.app) |
+| **Kapruka Concierge** | React · TypeScript · Gemini AI · MCP | Multilingual (EN / SI / Tanglish) conversational gifting store connected to live store tools over MCP. | [Repo](https://github.com/RavishkaB2003/kapruka-mcp-challenge)&nbsp;·&nbsp;[Live](https://kapruka-mcp-challenge.vercel.app) |
+| **Project NOVA** | Python · Vosk · Win32 | 100% offline Windows voice-controlled assistive desktop companion with a `<35 MB` floating HUD. | [Repo](https://github.com/RavishkaB2003/Nova-Desktop-Companion) |
+| **Animeta** | React · Tailwind · Appwrite · GraphQL | Responsive anime discovery app powered by AniList GraphQL with debounced search and live trending tracking. | [Repo](https://github.com/RavishkaB2003/Animeta)&nbsp;·&nbsp;[Live](https://animeta-pi.vercel.app) |
 | **Java IMR** | Java 21 · Spring Boot · MySQL | Multi-role inventory, procurement, sales, and dispatch platform with JWT blacklisting across 43 REST endpoints. | [Repo](https://github.com/RavishkaB2003/Java-IMR-SpringBoot) |
 
 ---
 
 ## GitHub Stats
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats-fast.vercel.app/api?username=RavishkaB2003&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Ravishka's GitHub Stats" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RavishkaB2003&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&langs_count=4&hide=html,css,c%2B%2B,dart,cmake,c%23,php,swift,c" alt="Most Used Languages" width="100%" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=RavishkaB2003&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Ravishka's GitHub Stats" height="175" />
+  &nbsp;
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RavishkaB2003&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&langs_count=4&hide=html,css,c%2B%2B,dart,cmake,c%23,php,swift,c" alt="Most Used Languages" height="175" />
+</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=RavishkaB2003&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
