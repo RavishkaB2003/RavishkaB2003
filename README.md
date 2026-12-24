@@ -1,24 +1,84 @@
-# 💫 About Me:
-🚀 Software Engineering Undergraduate | Web & AI Enthusiast | Obsessed with Design & Development 🎨💻<br>🔭 I’m currently working on SpringBoot Java Application Development And Mobile Application Development<br>🌱 I’m currently learning To Be A Fullstack Developer<br>👨‍💻 All of my projects are available at (Under Development)<br>💬 Ask me about Web, AI, and DSA<br>📫 You can reach me ravishkabandarasct123@gmail.com<br>📄 My Side Hustle Raaviya Design<br>⚡ Fun fact I juggle web design, AI, and software development—but somehow, debugging a tiny error feels like the biggest challenge. 😆💻
+# Hi, I'm Ravishka
 
+**Software Engineering Undergraduate · Full-Stack Developer**
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Radix UI](https://img.shields.io/badge/radix%20ui-161618.svg?style=for-the-badge&logo=radix-ui&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=Hibernate&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=RavishkaB2003&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=RavishkaB2003&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=RavishkaB2003&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+I build end-to-end web applications primarily with the **MERN stack**, alongside backend systems in **Java (Spring Boot)** and **Python**—taking projects from architecture and automated testing through to deployment. I also specialize in **AI and agentic workflows** powered by Google Gemini and Model Context Protocol (MCP), pairing practical automation with clean, reliable UI/UX.
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=RavishkaB2003&theme=radical&no-frame=false&no-bg=true&margin-w=4)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=RavishkaB2003&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="left">
+  <a href="mailto:ravishkabandarasct123@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1a1b27?style=for-the-badge&logo=gmail&logoColor=70a5fd" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/ravishka-bandara-177239308">
+    <img src="https://img.shields.io/badge/LinkedIn-1a1b27?style=for-the-badge&logo=linkedin&logoColor=70a5fd" alt="LinkedIn" />
+  </a>
+  <!-- Portfolio link (add URL once deployed):
+  <a href="https://YOUR-PORTFOLIO-URL">
+    <img src="https://img.shields.io/badge/Portfolio-1a1b27?style=for-the-badge&logo=googlechrome&logoColor=38bdae" alt="Portfolio" />
+  </a>
+  -->
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=RavishkaB2003&icon=2&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## Tech Stack
+
+<table>
+  <tr>
+    <td><strong>Frontend &amp; MERN</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,ts,tailwind,nextjs&theme=dark" alt="MongoDB, Express, React, Node.js, TypeScript, Tailwind CSS, Next.js" height="44" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Backend &amp; Data</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=java,spring,py,mysql,postgres&theme=dark" alt="Java, Spring Boot, Python, MySQL, PostgreSQL" height="44" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Tools &amp; Testing</strong></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=git,postman,docker,vitest&theme=dark" alt="Git, Postman, Docker, Vitest" height="44" />
+      <img src="./assets/playwright.svg" alt="Playwright" height="44" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Featured Projects
+
+| Project | Stack | Summary | Links |
+| :--- | :--- | :--- | :--- |
+| **PayPulse** | React · TypeScript · Node.js · Gemini AI | AI milestone escrow platform with Gemini vision receipt &amp; waybill scanning, 94% Vitest coverage, Playwright E2E tests, and Docker CI/CD. | [Repo](https://github.com/RavishkaB2003/Paypal-AI-Hackathon-) · [Live](https://paypal-ai-hackathon-one.vercel.app) |
+| **Kapruka Concierge** | React · TypeScript · Gemini AI · MCP | Multilingual (EN / SI / Tanglish) conversational gifting store connected to live store tools over MCP. | [Repo](https://github.com/RavishkaB2003/kapruka-mcp-challenge) · [Live](https://kapruka-mcp-challenge.vercel.app) |
+| **Project NOVA** | Python · Vosk · Win32 | 100% offline Windows voice-controlled assistive desktop companion with a `&lt;35 MB` floating HUD. | [Repo](https://github.com/RavishkaB2003/Nova-Desktop-Companion) |
+| **Animeta** | React · Tailwind · Appwrite · GraphQL | Responsive anime discovery app powered by AniList GraphQL with debounced search and live trending tracking. | [Repo](https://github.com/RavishkaB2003/Animeta) · [Live](https://animeta-pi.vercel.app) |
+| **Java IMR** | Java 21 · Spring Boot · MySQL | Multi-role inventory, procurement, sales, and dispatch platform with JWT blacklisting across 43 REST endpoints. | [Repo](https://github.com/RavishkaB2003/Java-IMR-SpringBoot) |
+
+---
+
+## GitHub Stats
+
+<table align="center" width="100%">
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats-fast.vercel.app/api?username=RavishkaB2003&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Ravishka's GitHub Stats" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=RavishkaB2003&layout=compact&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&langs_count=4&hide=html,css,c%2B%2B,dart,cmake,c%23,php,swift,c" alt="Most Used Languages" width="100%" />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=RavishkaB2003&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy-eight.vercel.app/?username=RavishkaB2003&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=-1" alt="GitHub Trophies" />
+</p>
+
+<p align="center">
+  <img src="./assets/top-repos.svg" alt="Top Contributed Repositories" width="100%" />
+</p>
