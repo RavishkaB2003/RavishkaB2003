@@ -14,7 +14,7 @@
 </defs>
 <rect x="0.5" y="0.5" width="819" height="325" rx="10" fill="#1a1b27" stroke="#2f3549" />
 <text x="28" y="34" class="title" fill="#70a5fd">Top Contributed Repositories</text>
-<text x="792" y="34" text-anchor="end" class="subtitle" fill="#a9b1d6">786 commits in the last year</text>
+<text x="792" y="34" text-anchor="end" class="subtitle" fill="#a9b1d6">928 commits in the last year</text>
 <line x1="28" y1="48" x2="792" y2="48" stroke="#2f3549" stroke-width="1" />
 <text x="28" y="82" class="repo" fill="#e4e2e2">Open-Agentic-Web-Challenge</text>
 <circle cx="33" cy="98" r="4.5" fill="#3178c6" />
@@ -22,30 +22,30 @@
 <rect x="390" y="75" width="320" height="10" rx="5" fill="#242938" />
 <rect x="390" y="75" width="320.0" height="10" rx="5" fill="url(#barGrad)" />
 <text x="792" y="84" text-anchor="end" class="count" fill="#38bdae">347 commits</text>
-<text x="28" y="128" class="repo" fill="#e4e2e2">LearnThread</text>
-<circle cx="33" cy="144" r="4.5" fill="#00B4AB" />
-<text x="43" y="148" class="meta" fill="#a9b1d6">Dart</text>
+<text x="28" y="128" class="repo" fill="#e4e2e2">KestrelDM</text>
+<circle cx="33" cy="144" r="4.5" fill="#dea584" />
+<text x="43" y="148" class="meta" fill="#a9b1d6">Rust</text>
 <rect x="390" y="121" width="320" height="10" rx="5" fill="#242938" />
-<rect x="390" y="121" width="81.2" height="10" rx="5" fill="url(#barGrad)" />
-<text x="792" y="130" text-anchor="end" class="count" fill="#38bdae">88 commits</text>
-<text x="28" y="174" class="repo" fill="#e4e2e2">Nova-Desktop-Companion</text>
-<circle cx="33" cy="190" r="4.5" fill="#3572A5" />
-<text x="43" y="194" class="meta" fill="#a9b1d6">Python</text>
+<rect x="390" y="121" width="131.0" height="10" rx="5" fill="url(#barGrad)" />
+<text x="792" y="130" text-anchor="end" class="count" fill="#38bdae">142 commits</text>
+<text x="28" y="174" class="repo" fill="#e4e2e2">LearnThread</text>
+<circle cx="33" cy="190" r="4.5" fill="#00B4AB" />
+<text x="43" y="194" class="meta" fill="#a9b1d6">Dart</text>
 <rect x="390" y="167" width="320" height="10" rx="5" fill="#242938" />
-<rect x="390" y="167" width="70.1" height="10" rx="5" fill="url(#barGrad)" />
-<text x="792" y="176" text-anchor="end" class="count" fill="#38bdae">76 commits</text>
-<text x="28" y="220" class="repo" fill="#e4e2e2">Animeta</text>
-<circle cx="33" cy="236" r="4.5" fill="#f1e05a" />
-<text x="43" y="240" class="meta" fill="#a9b1d6">JavaScript</text>
+<rect x="390" y="167" width="81.2" height="10" rx="5" fill="url(#barGrad)" />
+<text x="792" y="176" text-anchor="end" class="count" fill="#38bdae">88 commits</text>
+<text x="28" y="220" class="repo" fill="#e4e2e2">Nova-Desktop-Companion</text>
+<circle cx="33" cy="236" r="4.5" fill="#3572A5" />
+<text x="43" y="240" class="meta" fill="#a9b1d6">Python</text>
 <rect x="390" y="213" width="320" height="10" rx="5" fill="#242938" />
-<rect x="390" y="213" width="40.6" height="10" rx="5" fill="url(#barGrad)" />
-<text x="792" y="222" text-anchor="end" class="count" fill="#38bdae">44 commits</text>
-<text x="28" y="266" class="repo" fill="#e4e2e2">Java-IMR-SpringBoot</text>
-<circle cx="33" cy="282" r="4.5" fill="#b07219" />
-<text x="43" y="286" class="meta" fill="#a9b1d6">Java</text>
+<rect x="390" y="213" width="70.1" height="10" rx="5" fill="url(#barGrad)" />
+<text x="792" y="222" text-anchor="end" class="count" fill="#38bdae">76 commits</text>
+<text x="28" y="266" class="repo" fill="#e4e2e2">Animeta</text>
+<circle cx="33" cy="282" r="4.5" fill="#f1e05a" />
+<text x="43" y="286" class="meta" fill="#a9b1d6">JavaScript</text>
 <rect x="390" y="259" width="320" height="10" rx="5" fill="#242938" />
 <rect x="390" y="259" width="40.6" height="10" rx="5" fill="url(#barGrad)" />
 <text x="792" y="268" text-anchor="end" class="count" fill="#38bdae">44 commits</text>
 <text x="28" y="314" class="subtitle" fill="#a9b1d6">Auto-generated via GitHub Actions · @RavishkaB2003</text>
-<text x="792" y="314" text-anchor="end" class="subtitle" fill="#a9b1d6">Updated 2026-12-28 05:27 UTC</text>
+<text x="792" y="314" text-anchor="end" class="subtitle" fill="#a9b1d6">Updated 2026-12-29 06:30 UTC</text>
 </svg>
